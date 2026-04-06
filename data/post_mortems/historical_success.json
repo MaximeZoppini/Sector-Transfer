@@ -1,0 +1,57 @@
+[
+    {
+        "name": "Ray-Ban Meta Smart Glasses",
+        "year": 2023,
+        "sector": "Wearables / Lunettes connectées",
+        "success_factors": {
+            "timing": "Parfait. Les mœurs ont évolué avec l'usage intensif des stories/reels et le design est redevenu 'discret' et classique.",
+            "maturity": "Maturité technique (IA vocale performante, autonomie décente) et partenariat avec une marque de mode (Luxottica).",
+            "advantage": "N'essaye pas de remplacer l'écran, mais enrichit l'audio et la capture. Utilisation de l'IA multimodale comme killer app."
+        },
+        "analogy_points": ["Réalité Augmentée légère", "IA embarquée", "Capture mains-libres"]
+    },
+    {
+        "name": "iPad (Apple)",
+        "year": 2010,
+        "sector": "Hardware / Informatique Mobile",
+        "success_factors": {
+            "timing": "Arrivé après l'iPhone, le public était déjà éduqué aux interfaces tactiles et aux 'Apps'.",
+            "maturity": "Ecosystème App Store déjà mature, processeurs mobiles suffisants pour du web fluide.",
+            "advantage": "Simplicité radicale face aux 'Tablets PC' complexes sous Windows qui existaient depuis 2002."
+        },
+        "analogy_points": ["Tablettes", "Consommation média nomade", "Post-PC era"]
+    },
+    {
+        "name": "Tesla Model S",
+        "year": 2012,
+        "sector": "Automobile / EV",
+        "success_factors": {
+            "timing": "Montée des préoccupations écologiques et subventions gouvernementales.",
+            "maturity": "Batteries Li-ion atteignant une densité énergétique viable. Création de l'infrastructure (Superchargers) en parallèle.",
+            "advantage": "Positionnement 'Luxe et Performance' plutôt que 'Économique et Lent' (contrairement aux tentatives précédentes)."
+        },
+        "analogy_points": ["Véhicules Électriques", "Infrastructure de charge", "Software-defined vehicles"]
+    },
+    {
+        "name": "TikTok (ByteDance)",
+        "year": 2018,
+        "sector": "Social Media / Video",
+        "success_factors": {
+            "timing": "Explosion du temps de cerveau disponible sur mobile et fin de la domination de Facebook chez les jeunes.",
+            "maturity": "Algorithmes de recommandation (AI) capables de comprendre l'intérêt utilisateur sans avoir besoin d'un 'graphe social' (followers).",
+            "advantage": "Suppression totale de la friction (swipe infini) et outils de création intégrés puissants."
+        },
+        "analogy_points": ["Short-form video", "Algorithmic feed", "Content creation tools"]
+    },
+    {
+        "name": "Netflix (Streaming Era)",
+        "year": 2007,
+        "sector": "Entertainment / Cloud",
+        "success_factors": {
+            "timing": "Transition entamée juste avant la mort massive du DVD. Pari sur le haut débit.",
+            "maturity": "Déploiement de la fibre et de l'ADSL2+. Capacités serveurs (AWS) permettant le scaling mondial.",
+            "advantage": "Transition radicale du modèle économique (Location -> Abonnement illimité)."
+        },
+        "analogy_points": ["VOD", "Subscription models", "Cloud distribution"]
+    }
+]

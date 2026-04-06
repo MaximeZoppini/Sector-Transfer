@@ -1,0 +1,57 @@
+[
+    {
+        "name": "Google Glass (Explorer Edition)",
+        "year": 2013,
+        "sector": "Wearables / Lunettes connectées",
+        "post_mortem": {
+            "timing": "Trop tôt. Les mœurs n'étaient pas prêtes pour la présence constante d'une caméra sur le visage (peur pour la vie privée).",
+            "maturity": "Infrastructure limitée (autonomie, puissance de calcul locale), design trop futuriste et stigmatisant.",
+            "risk": "L'aspect 'Creepy' a tué l'adoption sociale avant que l'utilité technique ne soit prouvée."
+        },
+        "analogy_points": ["Réalité Augmentée grand public", "Caméras embarquées", "Wearables faciaux"]
+    },
+    {
+        "name": "Xbox One (Lancement initial)",
+        "year": 2013,
+        "sector": "Gaming / Divertissement",
+        "post_mortem": {
+            "timing": "Trop tôt pour le 'Tout Numérique'. Les connexions internet mondiales n'étaient pas assez stables pour imposer une connexion permanente.",
+            "maturity": "Le marché physique (revente de jeux) était encore trop puissant face à l'infrastructure Cloud de l'époque.",
+            "risk": "Vouloir supprimer la propriété physique trop brutalement sans compensation d'usage suffisante."
+        },
+        "analogy_points": ["Cloud Gaming", "Distribution numérique exclusive", "Hardware lié au service"]
+    },
+    {
+        "name": "Segway IT",
+        "year": 2001,
+        "sector": "Micro-mobilité",
+        "post_mortem": {
+            "timing": "Annoncé comme révolutionnaire ('Ginger'), il a souffert d'une hype démesurée suivie d'une déception sur l'utilité réelle.",
+            "maturity": "Régulation urbaine inexistante : interdit sur les trottoirs, trop lent pour la route. Coût prohibitif (5000$).",
+            "risk": "Absence de 'Use Case' claire pour le grand public. Erreur de positionnement prix/usage."
+        },
+        "analogy_points": ["Trottinettes électriques", "Mobilité douce", "Gyropodes"]
+    },
+    {
+        "name": "Quibi",
+        "year": 2020,
+        "sector": "Streaming / Media",
+        "post_mortem": {
+            "timing": "Pire timing possible. Lancé pour la consommation mobile 'entre deux rendez-vous' juste au moment du confinement COVID mondial.",
+            "maturity": "Surestimation de l'envie des gens de payer pour du contenu court (short-form) face à TikTok (gratuit) et Netflix (confort salon).",
+            "risk": "Concept rigide ('Quick Bites') déconnecté de l'évolution des plateformes sociales gratuites."
+        },
+        "analogy_points": ["Short-form video", "Mobile-only streaming", "Contenu premium vertical"]
+    },
+    {
+        "name": "Palm Foleo",
+        "year": 2007,
+        "sector": "Hardware / Informatique",
+        "post_mortem": {
+            "timing": "Précurseur des Netbooks et des tablettes avec clavier. Annulé 3 mois après l'annonce.",
+            "maturity": "Le concept de 'comptagnon de smartphone' était trop complexe à l'époque où les smartphones n'étaient pas encore le centre du monde (pre-iPhone dominance).",
+            "risk": "Produit intermédiaire sans utilité propre forte. Les composants étaient trop chers pour les performances offertes."
+        },
+        "analogy_points": ["Netbooks", "iPad Pros", "Samsung Dex", "Accessoires smartphones"]
+    }
+]
